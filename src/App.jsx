@@ -1,20 +1,17 @@
-import { Routes, Route } from 'react-router-dom'
 import { Navbar } from "./components/Navbar";
-
-import OverviewPage from './pages/OverviewPage'
-import ApplicationsPage from './pages/ApplicationsPage'
-import SettingsPage from './pages/SettingsPage'
-import './App.css'
+import { Routes, Route } from 'react-router-dom'
+import Dashboard from './pages/Dashboard.jsx'
+import Applications from './pages/Applications.jsx'
 
 export default function App() {
+
   return (
     <>
       <Navbar />
       <main>
         <Routes>
-          <Route path="/" element={<OverviewPage />} />
-          <Route path="/applications" element={<ApplicationsPage />} />
-          <Route path="/settings" element={<SettingsPage />} />
+          <Route path="/" element={<Dashboard />} />
+          <Route path="/applications" element={<Applications />} />
         </Routes>
       </main>
     </>
