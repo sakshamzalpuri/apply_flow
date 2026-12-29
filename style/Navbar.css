@@ -1,6 +1,6 @@
-﻿.navbar {
-    background: var(--nav-surface);
-    border-bottom: 1px solid var(--outline-variant);
+.navbar {
+    background: #17131E;
+    color: #FFFFFF;
 }
 
 .navbar-container {
@@ -17,10 +17,12 @@
 .navbar-brand {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 9px;
     justify-self: start;
     color: inherit;
+    font-size: 24px;
     font-weight: 600;
+    letter-spacing: -0.03em;
     text-decoration: none;
 }
 
@@ -28,41 +30,49 @@
     display: flex;
     gap: var(--space-1);
     padding: var(--space-1);
-    border: 1px solid var(--outline-variant);
+    border: 1px solid #393342;
     border-radius: var(--radius-full);
-    background-color: var(--surface-container-low);
+    background: #25202D;
 }
 
 .nav-link {
-    padding: 7px var(--space-4);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 15px;
+    border: 1px solid transparent;
     border-radius: var(--radius-full);
-    color: var(--on-surface-variant);
+    color: #BEB7C8;
     font-size: var(--text-sm);
-    font-weight: 600;
+    line-height: 20px;
     text-decoration: none;
 }
 
-.nav-link:hover {
-    color: var(--on-nav-active);
-}
-
 .nav-link.active {
-    background-color: var(--surface-container-lowest);
-    color: var(--on-nav-active);
+    border-color: #5D5469;
+    background: #463E51;
+    color: #FFFFFF;
 }
 
-.navbar-workspace {
+.navbar-avatar {
+    display: grid;
+    place-items: center;
     justify-self: end;
-    color: var(--on-surface-variant);
-    font-size: var(--text-xs);
+    width: 35px;
+    height: 35px;
+    border-radius: var(--radius-full);
+    background: #D9C5FC;
+    color: #2A1B40;
+    font-size: var(--text-sm);
+    font-weight: 700;
 }
 
 .navbar-container a:focus-visible {
-    outline: 2px solid var(--primary);
+    outline: 2px solid #BD93FF;
     outline-offset: 2px;
 }
 
-@media (max-width: 480px) {
+@media (max-width: 600px) {
     .navbar-container {
         grid-template-columns: 1fr 1fr;
     }
@@ -73,7 +83,7 @@
         justify-self: center;
     }
 
-    .navbar-workspace {
+    .navbar-avatar {
         grid-column: 2;
         grid-row: 1;
     }

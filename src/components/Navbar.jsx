@@ -1,4 +1,4 @@
-﻿import { Link, NavLink } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 import "../../style/Navbar.css";
 
 export function Navbar() {
@@ -6,29 +6,40 @@ export function Navbar() {
         <header className="navbar">
             <div className="navbar-container">
                 <Link to="/" className="navbar-brand">
-                    <svg width="26" height="20" viewBox="0 0 26 20" fill="none" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
-                        <g clipPath="url(#clip0_1_7)">
-                            <path d="M4.77508 1H15.5751C16.7341 1 17.3693 1.94098 16.9927 3.1V3.1C16.6159 4.2598 15.3702 5.2 14.2104 5.2H3.41042C2.25062 5.2 1.61591 4.2598 1.99275 3.1V3.1C2.36959 1.9402 3.61528 1 4.77508 1Z" fill="#125E4D"/>
-                            <path d="M7.56562 7.8H18.3656C19.5246 7.8 20.1599 8.74098 19.7833 9.9C19.4067 11.059 18.16 12 17.001 12H6.20096C5.04116 12 4.40645 11.0598 4.78329 9.9C5.16013 8.7402 6.40582 7.8 7.56562 7.8Z" fill="#1D7A65"/>
-                            <path d="M1.35616 14.6H9.15616C10.3152 14.6 10.9504 15.541 10.5738 16.7V16.7C10.1972 17.859 8.95052 18.8 7.7915 18.8H-0.00849941C-1.1683 18.8 -1.80301 17.8598 -1.42617 16.7V16.7C-1.04933 15.5402 0.196366 14.6 1.35616 14.6Z" fill="#6FA99B"/>
-                        </g>
+                    <svg width="36" height="34" viewBox="0 0 36 34" aria-hidden="true">
                         <defs>
-                            <clipPath id="clip0_1_7">
-                                <rect width="26" height="20" fill="white"/>
-                            </clipPath>
+                            <linearGradient id="brand-fill" x1="0" y1="0" x2="0" y2="1">
+                                <stop offset="0" stopColor="#CDB0FF" />
+                                <stop offset="1" stopColor="#7B4FC9" />
+                            </linearGradient>
                         </defs>
+                        <g fill="url(#brand-fill)" stroke="url(#brand-fill)" strokeWidth="2" strokeLinejoin="round">
+                            <path d="M10.5 6 34 1.5 32 6.5 8.5 11Z" />
+                            <path d="M6.5 16.5 30 12 28 17 4.5 21.5Z" />
+                            <path d="M3.5 27 26 22.5 24 27.5 1.5 32Z" />
+                        </g>
                     </svg>
                     ApplyFlow
                 </Link>
                 <nav className="nav-links" aria-label="Main navigation">
                     <NavLink to="/" end className="nav-link">
-                        Dashboard
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.3" aria-hidden="true">
+                            <rect x="1.7" y="1.7" width="5" height="6.6" rx="1.2" />
+                            <rect x="9.3" y="1.7" width="5" height="4" rx="1.2" />
+                            <rect x="1.7" y="10.9" width="5" height="3.4" rx="1.2" />
+                            <rect x="9.3" y="8.3" width="5" height="6" rx="1.2" />
+                        </svg>
+                        Overview
                     </NavLink>
                     <NavLink to="/applications" className="nav-link">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" strokeWidth="1.3" aria-hidden="true">
+                            <rect x="1.7" y="4.3" width="12.6" height="9.4" rx="1.5" />
+                            <path d="M5.3 4.3V2.9c0-.6.4-1 1-1h3.4c.6 0 1 .4 1 1v1.4M1.7 8.6h12.6M8 7.6v2" />
+                        </svg>
                         Applications
                     </NavLink>
                 </nav>
-                <p className="navbar-workspace">Personal Workspace</p>
+                <span className="navbar-avatar" aria-hidden="true">SK</span>
             </div>
         </header>
     );

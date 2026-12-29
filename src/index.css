@@ -1,10 +1,10 @@
-﻿@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;750&display=swap');
+﻿@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&display=swap');
 
 :root {
   color-scheme: light;
 
   /* Surfaces and text */
-  --surface: #F3F6F5;
+  --surface: #F8F8FB;
   --surface-container-lowest: #FFFFFF;
   --surface-container-low: #EAF0ED;
   --outline-variant: #D7E0DC;
@@ -51,7 +51,7 @@
   --on-error-container: #991B1B;
 
   /* Typography */
-  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
 
   --text-xs: 12px;
   --text-sm: 14px;
@@ -71,8 +71,8 @@
   --space-12: 48px;
 
   /* Layout */
-  --content-max-width: 1300px;
-  --navbar-height: 64px;
+  --content-max-width: 1368px;
+  --navbar-height: 74px;
   --page-padding: 32px;
   --section-gap: 24px;
   --card-padding: 20px;
@@ -123,5 +123,5 @@ body {
   flex: 1;
   max-width: var(--content-max-width);
   margin-inline: auto;
-  padding: 20px clamp(16px, 2.5vw, 24px);
+  padding: 32px clamp(16px, 2.5vw, 24px);
 }
