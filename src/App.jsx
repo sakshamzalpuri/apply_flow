@@ -6,9 +6,9 @@ import Applications from './pages/Applications.jsx'
 
 export default function App() {
   const sampleApplications = [
-  { id: "sample-1", company: "Acme", role: "Frontend Developer", status: "applied", appliedDate: "2026-12-20" },
-  { id: "sample-2", company: "Acme", role: "Frontend Developer", status: "applied", appliedDate: "2026-12-20" },
-]
+    { id: "sample-1", company: "Acme", role: "Frontend Developer", status: "applied", appliedDate: "2026-12-20" },
+    { id: "sample-2", company: "Acme", role: "Frontend Developer", status: "applied", appliedDate: "2026-12-20" },
+  ]
   const [applications] = useState(sampleApplications)
 
   return (
